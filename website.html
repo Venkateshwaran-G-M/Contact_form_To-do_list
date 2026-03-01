@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML CSS JS Task</title>
+    <link rel="stylesheet" href="portfolio_style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation (Flexbox) -->
+    <nav class="navbar">
+        <h2>Contact form and To-do list</h2>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Contact</a>
+            <a href="#">Tasks</a>
+        </div>
+    </nav>
+
+    <!-- Main Content (Grid) -->
+    <div class="container">
+
+        <!-- Contact Form -->
+        <div class="card">
+            <h3>Contact Form</h3>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Enter Name">
+                <input type="email" id="email" placeholder="Enter Email">
+                <textarea id="message" placeholder="Enter Message"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <!-- To-Do List -->
+        <div class="card">
+            <h3>To-Do List</h3>
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <button id="addTaskBtn">Add Task</button>
+            <ul id="taskList"></ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
